@@ -1,0 +1,5 @@
+echo "$ date"; date
+echo; echo "$ tail -n 3 ~/backups/backup.log"; tail -n 3 ~/backups/backup.log
+echo; echo "$ crontab -l"; crontab -l
+echo; echo "$ cat ~/backups/backup.log"; cat ~/backups/backup.log
+echo; echo "$ ls -l ~/backups"; ls -l ~/backups
